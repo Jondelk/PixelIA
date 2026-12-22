@@ -4,9 +4,12 @@
 > en el repositorio**, no lo que dicen los prompts ni el resto de `docs/`, que tienen deriva (§12).
 > Si el código y este documento no coinciden, **manda el código**: corrige este documento.
 >
-> - Última revisión: **2026-10-17**, rama `feat/prompts-9-11` en `44caecf` («Add Prompt 19: Personal
->   Week Planner and Google Calendar»), **al día con `origin`** (los Prompts 16–19 y el cambio de voz ya
->   están subidos, con autorización del usuario). Antes: hasta `79b97e7` (Prompt 15), al día con `origin` (los commits de los Prompts 14 + 14.1 y 15 ya están subidos; contiene `feat/etapa-0-foundation` en `c846956`) y el commit del Prompt 13 (Campaign Manager, `a65e28c`, ya en `origin`),
+> - Última revisión: **2026-12-22**, rama `feat/prompts-9-11` en `1c0f0d9` («Fix repository lint and
+>   dependency lock»), **al día con `origin`** y **árbol de trabajo limpio**. Todo lo descrito abajo
+>   está committeado y subido a `origin/feat/prompts-9-11`: Prompts 16–20, el cambio de voz, el
+>   personaje 3D (Pixel Sculpt) con sincronía labial, el onboarding desde documentos, el manual de
+>   marca, la entrada pública y el fix de lint y lock. `npm run lint`, `npm run typecheck` y
+>   `npm run test` (contracts + API + web) verificados en verde el 2026-12-22. Antes: hasta `79b97e7` (Prompt 15), al día con `origin` (los commits de los Prompts 14 + 14.1 y 15 ya están subidos; contiene `feat/etapa-0-foundation` en `c846956`) y el commit del Prompt 13 (Campaign Manager, `a65e28c`, ya en `origin`),
 >   hecho con autorización del usuario el 2026-10-09 en su equipo (Windows, Claude Code en VS Code),
 >   Encima, el **Prompt 14 (Enterprise Content Planner) y el Prompt 14.1 (Zero-entry UX:
 >   PixelCommand), implementados, verificados y confirmados en un único commit** (`1593576`) ("Add Prompt 14: Enterprise Content Planner and zero-entry Pixel Command"),
@@ -14,17 +17,20 @@
 > - Encima, el **Prompt 15 (Brand Guardian Core)**, implementado y confirmado en el commit "Add Prompt 15: Pixel Brand Guardian Core" (`79b97e7`, autorizado el 2026-10-10, ya en `origin`), verificado el
 >   2026-10-10 (§13).
 > - Encima, el **Prompt 16 (Creative Memory)**, confirmado en el commit "Add Prompt 16: Pixel Creative
->   Memory" (`29fbb77`, autorizado el 2026-10-13, **sin push**), verificado el 2026-10-13 (§13).
+>   Memory" (`29fbb77`, autorizado el 2026-10-13, **en `origin`**), verificado el 2026-10-13 (§13).
 > - Encima, el **Prompt 17 (Pixel Presence V1)**, confirmado en el commit "Add Prompt 17: Pixel
->   Presence V1" (`8545a3e`, autorizado el 2026-10-14, **sin push**), verificado el 2026-10-13/14 (§13).
+>   Presence V1" (`8545a3e`, autorizado el 2026-10-14, **en `origin`**), verificado el 2026-10-13/14 (§13).
 > - Encima, el **Prompt 18 (Pixel Action Foundation)**, confirmado en `8fe0682` y la preferencia de voz
 >   `es-CO` en `416354e`, ambos autorizados y en `origin`.
 > - Encima, el **Prompt 19 (Personal Week Planner + Google Calendar)**, confirmado en `44caecf`
 >   (autorizado; en `origin`). Google Calendar real conectado en el equipo del usuario el 2026-10-17.
-> - Encima, **sin commit y sin push**: el **Prompt 20 (Mi agenda)**, implementado y verificado el
->   2026-10-17 (§13), **pendiente de revisión** del usuario.
-> - Encima, en la rama **`feat/avatar-3d-lipsync`** (sin push): **Personaje 3D (Pixel Sculpt) y
->   sincronía labial**, más el onboarding desde documentos y el manual de marca (§13, 2026-10-14).
+> - Encima, el **Prompt 20 (Mi agenda)**, confirmado en el commit "Add Prompt 20: Personal Agenda"
+>   (`06321e9`, autorizado el 2026-10-17, **en `origin`**), verificado el 2026-10-17 (§13).
+> - Encima, el **Personaje 3D (Pixel Sculpt) y sincronía labial**, más el onboarding desde documentos
+>   y el manual de marca, confirmados en `d54555d`, `2aa8f8c`, `5853ef9` y `ab9e492` (2026-10-17,
+>   **en `origin`**; §13).
+> - Encima, la **entrada pública de Pixel** (`11f5c01`, 2026-11-10) y el **fix de lint y lock**
+>   (`1c0f0d9`, 2026-11-22), ambos **en `origin`**.
 > - Leyenda: ✅ implementado y verificado (tests automáticos; si solo hubo revisión manual, se dice) ·
 >   🟨 parcial · 📝 solo planificado (docs o prompts, sin código) · ❓ pendiente de verificación ·
 >   ⛔ bloqueado.
@@ -33,22 +39,24 @@
 
 | Tema | Estado |
 |---|---|
-| Última etapa verificada | **Etapa AG — Mi agenda (Prompt 20)**, implementada y verificada el 2026-10-17 (§13) en el equipo del usuario, **sin commit ni push, pendiente de revisión**. Debajo, todo en `origin`: Etapa GC (Prompt 19, `44caecf`), Etapa AF (Prompt 18, `8fe0682`) + voz `es-CO` (`416354e`), Etapa PR (Prompt 17, `8545a3e`), Etapa CM (Prompt 16, `29fbb77`), Etapa G (`79b97e7`), Etapas Z y EC (`1593576`), Etapa M (`a65e28c`), Etapas O, C, D y E (`e59757d`) y la entrada pública (`24e300a`). |
+| Última etapa verificada | **Etapa AG — Mi agenda (Prompt 20)**, `06321e9`, **en `origin`** y verificada. Encima, también en `origin`: personaje 3D (Pixel Sculpt) + sincronía labial + onboarding desde documentos + manual de marca (`d54555d`, `2aa8f8c`, `5853ef9`, `ab9e492`), entrada pública de Pixel (`11f5c01`) y fix de lint y lock (`1c0f0d9`, cabeza de la rama). Debajo, todo en `origin`: Etapa GC (Prompt 19, `44caecf`), Etapa AF (Prompt 18, `8fe0682`) + voz `es-CO` (`416354e`), Etapa PR (Prompt 17, `8545a3e`), Etapa CM (Prompt 16, `29fbb77`), Etapa G (`79b97e7`), Etapas Z y EC (`1593576`), Etapa M (`a65e28c`), Etapas O, C, D y E (`e59757d`) y la entrada pública inicial (`24e300a`). |
 | Prompts | Prompt 9 = Operations, 10 = Content Planner, 11 = Daily Director, **12** = Shared Operations + Enterprise Projects (Etapa E; confirmado: el texto del Prompt 12 se recibió e implementó en la sesión del equipo del usuario el 2026-10-08), **13 = Enterprise Campaign Manager** (Etapa M; el usuario envió el texto "PROMPT 13 — ENTERPRISE CAMPAIGN MANAGER" el 2026-10-09), **14 = Enterprise Content Planner** (Etapa EC; recibido el 2026-10-09), **14.1 = Zero-entry UX / PixelCommand** (Etapa Z; recibido el 2026-10-09: "PROMPT 14.1 — ZERO-ENTRY UX"), **15 = Brand Guardian Core** (Etapa G; recibido el 2026-10-10: "PIXEL BRAND GUARDIAN CORE"), **16 = Creative Memory** (Etapa CM; recibido el 2026-10-13: "PROMPT 16 — PIXEL CREATIVE MEMORY"; el mensaje llegó truncado en §142), **17 = Pixel Presence V1** (Etapa PR; recibido el 2026-10-13: "PIXEL PRESENCE V1"; llegó cortado en §150 y el usuario envió después §150–§173), **18 = Pixel Action Foundation** (Etapa AF; recibido el 2026-10-14 en dos partes: "PROMPT 18 — PIXEL ACTION FOUNDATION" Parte 1/2 —auditoría— y Parte 2/2 —«ajustada después de la auditoría real»—; un primer envío anterior llegó cortado en §134 y se descartó), **19 = Personal Week Planner + Google Calendar** (Etapa GC; recibido el 2026-10-14 en dos partes: Parte 1/2 —auditoría, sin código— y Parte 2/2 —«Ahora sí: IMPLEMENTA»—; un primer envío llegó cortado en §128), **20 = Mi agenda** (Etapa AG; recibido el 2026-10-17: "PROMPT 20 — MI AGENDA · Personal Time Hub"). La entrada pública no tiene número. |
 | Ramas | `feat/prompts-9-11` (nueva, en `origin`) = `feat/etapa-0-foundation` + este trabajo. `feat/etapa-0-foundation` sigue en `c846956`: **todavía no se ha fusionado**. |
 | Última etapa | **Mi agenda** (Prompt 20, Etapa AG), solo Personal: `/workspace/:id/agenda` con Hoy · Semana · Mes · Próximos en una ruta recargable (`?view=`), debajo de Inicio en la navegación; `PersonalAgendaService` + `GET …/agenda` (solo lectura, parámetros controlados) que combina Google Calendar (on demand, por la herramienta, nunca copiado), bloques de Pixel, tareas con fecha y fechas límite de proyectos en `AgendaItem` (Compromiso ● · Organizado por Pixel ◆ · Por organizar ○ · Fecha límite ◇), rangos centralizados en la zona del planificador, resumen determinista y avisos de conexión que no destruyen la agenda interna; «Reorganizar con Pixel» y borradores sin ids hacia PixelCommand (cambios solo con propuesta + confirmación), «el jueves en la tarde no puedo» (liberar una franja), «Próximos hoy» en «Tu día» y «Ver mi agenda» en el Inicio (`docs/PERSONAL-AGENDA.md`). Anterior: **Personal Week Planner + Google Calendar** (Prompt 19, Etapa GC; `docs/GOOGLE-CALENDAR.md`, `docs/PERSONAL-WEEK-PLANNER.md`). |
-| Siguiente paso | Usuario: revisar el Prompt 20 y decidir su commit; probar «Mi agenda» con su Google Calendar real (ya conectado). No empezar el Prompt 21 sin pedirlo (§14). |
+| Siguiente paso | Llevar el trabajo a `main` (hoy solo tiene `254e475 Initial commit`): fast-forward de `main` a `feat/prompts-9-11` (main es ancestro) para que el repositorio muestre el proyecto real al abrirlo. No empezar el Prompt 21 sin pedirlo (§14). |
 | Problema a conocer ya | Copiar `apps/api/.env.example` tal cual **impide arrancar la API** (`JWT_SECRET=` y `AI_PROVIDER=` vacíos no validan). Sigue igual en `e59757d`. Ver §11 y §15. |
-| Cambios sin commit | **Sí: todo el Prompt 20** (contracts `agenda.ts` —nuevo—, `capabilities.ts` (`agenda`), `calendar.ts` (`returnTo: agenda`); API: `calendar/agenda.service.ts` y `agenda.routes.ts` —nuevos—, rangos en `availability.ts`, `weekPlanning.service.ts` (lectura compartida y liberar una franja), `weekPlanningRules.ts`, adaptador de Google (fechas de todo el día, paginación), herramienta (`list_events` hasta 370 días), `action.report.ts`, `modules/index.ts`; web: feature nueva `agenda`, navegación, router, Dock, `PixelComposer`/`PixelCommand` (borrador), «Tu día», Inicio, sugerencias; tests y docs). El Prompt 19 está en `origin` (`44caecf`). |
+| Cambios sin commit | **Ninguno.** Árbol de trabajo limpio; `feat/prompts-9-11` al día con `origin` en `1c0f0d9`. |
 
 ## 1. Rama, commits y git
 
-- Ramas en `origin`: `main` (solo `254e475 Initial commit`), `docs/mvp-0.1` (`c71bf68`, ya contenida),
-  `feat/etapa-0-foundation` (`c846956`, Etapas 0 → P) y **`feat/prompts-9-11`** (`e59757d`, Etapas
-  O, C, D y E encima de la anterior, más la etapa de entrada pública y esta documentación, del
-  2026-10-09).
+- Ramas en `origin`: `main` (solo `254e475 Initial commit`, **todavía sin el trabajo**),
+  `docs/mvp-0.1` (`c71bf68`, ya contenida), `feat/etapa-0-foundation` (`c846956`, Etapas 0 → P) y
+  **`feat/prompts-9-11`** (`1c0f0d9`, toda la línea de trabajo hasta los Prompts 9–20, el personaje
+  3D, la entrada pública y el fix de lint y lock). `254e475` es ancestro de `feat/prompts-9-11`, así
+  que `main` puede avanzar por **fast-forward**.
 - La copia de trabajo de esta sesión está en `feat/prompts-9-11` (rama local que sigue a `origin`).
-- No hay PRs (no se ha pedido ninguno), ni CI (`.github/` no existe), ni hooks de git en el repo.
+- Hay **un PR abierto: #1 "Feat/prompts 9 11"** (`feat/prompts-9-11` → `main`). No hay CI
+  (`.github/` no existe) ni hooks de git en el repo.
 - Práctica hasta el Prompt 8: cada etapa se cerró con commit + push en `feat/etapa-0-foundation`. Los
   Prompts 9–12 se hicieron en el equipo del usuario y se subieron en un solo commit a una rama
   aparte. **Desde el 2026-10-08 el usuario exige autorización explícita antes de cualquier commit**
@@ -58,7 +66,13 @@
 
 | Commit | Fecha (UTC) | Autor | Mensaje |
 |---|---|---|---|
-| (sin commit) | 2026-10-17 | Claude | Prompt 20: Mi agenda (pendiente de revisión y autorización del usuario; sin push) |
+| `1c0f0d9` | 2026-11-22 | jondelk | Fix repository lint and dependency lock (cabeza de `feat/prompts-9-11`; en `origin`) |
+| `11f5c01` | 2026-11-10 | jondelk | Add public Pixel intro experience (en `origin`) |
+| `ab9e492` | 2026-10-17 | Claude | fix(onboarding): la lectura de documentos ya no deja información por fuera (en `origin`) |
+| `5853ef9` | 2026-10-17 | Claude | fix(avatar): una sola boca que se deforma, sin bocas superpuestas (en `origin`) |
+| `2aa8f8c` | 2026-10-17 | Claude | feat(avatar): sincronía labial con la voz y mejoras del personaje 3D (en `origin`) |
+| `d54555d` | 2026-10-17 | Claude | feat(avatar): personaje 3D con Pixel Sculpt, onboarding desde documentos y manual de marca (en `origin`) |
+| `06321e9` | 2026-10-17 | Claude | Add Prompt 20: Personal Agenda (autorizado; en `origin`) |
 | `44caecf` | 2026-10-14 | Claude | Add Prompt 19: Personal Week Planner and Google Calendar (autorizado; en `origin` desde el 2026-10-17) |
 | `416354e` | 2026-10-14 | Claude | Set Colombian Spanish voice preference (autorizado; en `origin`) |
 | `8fe0682` | 2026-10-14 | Claude | Add Prompt 18: Pixel Action Foundation (autorizado; en `origin`) |
